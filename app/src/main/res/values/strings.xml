@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Project</string>
+    <string name="app_title">FundraiseED</string>
+    <string name="welcome_back">WELCOME BACK</string>
+    <string name="login_title">LOGIN</string>
+    <string name="email_label">Email:</string>
+    <string name="email_hint">Email</string>
+    <string name="password_label">Password:</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="home_title">Home</string>
+    <string name="signup">signup</string>
+    <string name="signin">SignIn</string>
+    <string name="lastname">lastname</string>
+    <string name="last_name">Last Name</string>
+    <string name="first_name">First Name</string>
+    <string name="firstname">firstName</string>
+    <string name="signUp">Signup</string>
+    <string name="username">username</string>
+    <string name="userName">username</string>
+    <string name="sign_up">signup</string>
+</resources>
